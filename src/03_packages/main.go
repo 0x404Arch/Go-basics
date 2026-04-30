@@ -4,7 +4,7 @@ package main
 import (
 	"fmt"
 	"math"
-	"Go/src/basics/03_packages/utils"
+	"go-basics/src/03_packages/utils"
 )
 
 func main() {
