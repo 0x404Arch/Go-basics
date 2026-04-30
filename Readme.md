@@ -1,6 +1,6 @@
 # Go
 
-A progressive learning journey through Go fundamentals covering 14 lessons, from basic syntax to web servers.
+Basics of Go language
 
 ## Lessons
 
