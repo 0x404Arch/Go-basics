@@ -3,8 +3,8 @@ package main
 // Importing multiple packages we use. - () and in separate lines
 import (
 	"fmt"
-	"math"
 	"go-basics/src/03_packages/utils"
+	"math"
 )
 
 func main() {

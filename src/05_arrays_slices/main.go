@@ -14,7 +14,7 @@ func main() {
 	// Initialising arrays at the time of declaration
 	cars := [2]string{"BMW", "Audi"}
 	fmt.Println(cars)
-	
+
 	// Slices - A type of array but it doesn't have a fixed type
 	fruitSlice := []string{"Grape", "Banana", "Orange", "Cherry"}
 	fmt.Println(fruitSlice)

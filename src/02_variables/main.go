@@ -24,12 +24,12 @@ func main() {
 	fmt.Println(name, age)
 
 	fmt.Printf("%T\n", name) // Type of name - string
-	fmt.Printf("%T\n", age) // Type of age - int
+	fmt.Printf("%T\n", age)  // Type of age - int
 
 	age = 14
 	fmt.Println("Age is:", age)
 
-	// Using const 
+	// Using const
 	const fruit string = "Mango"
 	fmt.Println("My favorite fruit is:", fruit)
 

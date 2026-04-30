@@ -15,5 +15,5 @@ func main() {
 
 	fmt.Println(Greeting("Tony"))
 
-	fmt.Println(Sum(4,5))
+	fmt.Println(Sum(4, 5))
 }
