@@ -16,6 +16,6 @@ func about(w http.ResponseWriter, r *http.Request) {
 func main() {
 	http.HandleFunc("/", index)
 	http.HandleFunc("/about", about)
-	fmt.Println("Server Starting...")
+	fmt.Println("Server Started...")
 	http.ListenAndServe(":3000", nil)
 }
